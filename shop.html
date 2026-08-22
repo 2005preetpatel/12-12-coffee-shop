@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop Coffee | 12:12</title>
+<meta name="description" content="Shop freshly roasted single origins, blends, decaf and tasting bundles from 12:12.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preload" href="assets/fonts/HelveticaNowDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/HelveticaNowDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<!-- ===================== Announcement bar ===================== -->
+<div class="header-top-bar">
+  <span>Specialty Coffee Roasters — Roasted Fresh, Every Week</span>
+</div>
+
+<!-- ===================== Header ===================== -->
+<div class="section-header">
+  <div class="header-wrapper">
+    <header class="header">
+      <button class="header__icon header__icon--menu" data-menu-open aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <h1 class="header__heading">
+        <a href="index.html" aria-label="12:12 home">
+          <svg class="header__heading-logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="50" y="45" text-anchor="middle" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#151515">12</text>
+            <text x="50" y="90" text-anchor="middle" font-family="Inter Tight, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#151515">12</text>
+            <circle cx="22" cy="58" r="5" fill="#151515"/>
+            <circle cx="78" cy="58" r="5" fill="#151515"/>
+          </svg>
+        </a>
+      </h1>
+
+      <nav class="header__inline-menu">
+        <ul class="list-menu list-menu--inline" role="list">
+          <li>
+            <div class="mega-menu">
+              <span class="header__menu-item list-menu__item">
+                COFFEE
+                <svg class="icon-caret" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <div class="mega-menu__content">
+                <ul class="mega-menu__list" role="list">
+                  <li>
+                    <div class="mega-menu__link mega-menu__link--level-2">COFFEE TYPE</div>
+                    <ul class="list-unstyled" role="list">
+                      <li><a href="shop.html" class="mega-menu__link">Blends</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Single Origins</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Decaf</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Tasting Bundles</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Shop All</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <div class="mega-menu__link mega-menu__link--level-2">ROAST</div>
+                    <ul class="list-unstyled" role="list">
+                      <li><a href="shop.html" class="mega-menu__link">Milk-based</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Espresso</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Filter</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Shop All</a></li>
+                    </ul>
+                  </li>
+                  <li>
+                    <div class="mega-menu__link mega-menu__link--level-2">BREWING</div>
+                    <ul class="list-unstyled" role="list">
+                      <li><a href="shop.html" class="mega-menu__link">Reusable Cup</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Phin Filter</a></li>
+                      <li><a href="shop.html" class="mega-menu__link">Shop All</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li><a href="shop.html" class="header__menu-item list-menu__item"><span>SIGNATURE COFFEE</span></a></li>
+          <li><a href="about.html" class="header__menu-item list-menu__item"><span>ABOUT</span></a></li>
+          <li><a href="wholesale.html" class="header__menu-item list-menu__item"><span>WHOLESALE</span></a></li>
+          <li><a href="news.html" class="header__menu-item list-menu__item"><span>NEWS</span></a></li>
+          <li><a href="contact.html" class="header__menu-item list-menu__item"><span>CONTACT</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header__icons">
+        <a href="contact.html" class="header__icon" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </a>
+        <button class="header__icon" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="header__cart" data-cart-open>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          Cart
+          <span class="header__cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </header>
+  </div>
+</div>
+
+<!-- ===================== Mobile drawer ===================== -->
+<div class="menu-drawer" data-menu-drawer>
+  <div class="menu-drawer__head">
+    <span style="font-weight:700;font-size:20px;">12:12</span>
+    <button class="header__icon" data-menu-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <ul class="menu-drawer__menu">
+    <li>
+      <button data-drawer-toggle>COFFEE <span>+</span></button>
+      <ul class="menu-drawer__sub">
+        <li><a href="shop.html">Blends</a></li>
+        <li><a href="shop.html">Single Origins</a></li>
+        <li><a href="shop.html">Decaf</a></li>
+        <li><a href="shop.html">Tasting Bundles</a></li>
+        <li><a href="shop.html">Shop All</a></li>
+      </ul>
+    </li>
+    <li><a href="shop.html">SIGNATURE COFFEE</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="wholesale.html">WHOLESALE</a></li>
+    <li><a href="news.html">NEWS</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+</div>
+
+<main>
+
+<section class="page-hero">
+  <p class="page-hero__eyebrow">Shop</p>
+  <h1 class="page-hero__title">All Coffee</h1>
+  <p class="page-hero__lead">Blends, single origins, decaf and bundles &mdash; roasted in small batches every week and shipped within 48 hours of roasting.</p>
+</section>
+
+<section class="page-section">
+  <div class="product-grid">
+    <article class="product-card" style="background:#4352b7;color:#ffffff">
+      <span class="product-card__tag">Caramel, Cocoa &amp; Roasted Nut</span>
+      <h2 class="product-card__title">No.72 Bold - Signature Robusta Coffee</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#151515">72</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#151515" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#151515" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$22.00</span>
+    </article>
+    <article class="product-card" style="background:#eabe21;color:#151515">
+      <span class="product-card__tag">Caramel, Chocolate &amp; Creamy</span>
+      <h2 class="product-card__title">House Blend - Origin Coffee Blend</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#eabe21">12</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#eabe21" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#eabe21" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$21.00</span>
+    </article>
+    <article class="product-card" style="background:#00a86b;color:#151515">
+      <span class="product-card__tag">Almond, Brown Sugar &amp; Dark Chocolate</span>
+      <h2 class="product-card__title">No.29 Balance</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#00a86b">29</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#00a86b" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#00a86b" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$20.00</span>
+    </article>
+    <article class="product-card" style="background:#14b8b0;color:#151515">
+      <span class="product-card__tag">Blackberry, Cherry, Coconut &amp; Nougat</span>
+      <h2 class="product-card__title">Suke Quto</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#14b8b0">SQ</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#14b8b0" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#14b8b0" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$26.00</span>
+    </article>
+    <article class="product-card" style="background:#1493b8;color:#ffffff">
+      <span class="product-card__tag">Baked Apple, Cherry &amp; Honey</span>
+      <h2 class="product-card__title">Magdalena Ea Decaf</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#151515">DE</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#151515" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#151515" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$24.00</span>
+    </article>
+    <article class="product-card" style="background:#f38ea1;color:#151515">
+      <span class="product-card__tag">Blend Bundle</span>
+      <h2 class="product-card__title">Four Flavour Fiesta</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#f38ea1">x4</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#f38ea1" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#f38ea1" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$78.00</span>
+    </article>
+    <article class="product-card" style="background:#e87830;color:#151515">
+      <span class="product-card__tag">Slow Drip Coffee Bundle</span>
+      <h2 class="product-card__title">Phin Perfection Pack</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#e87830">PP</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#e87830" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#e87830" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$64.00</span>
+    </article>
+    <article class="product-card" style="background:#87ceeb;color:#151515">
+      <span class="product-card__tag">Brewing</span>
+      <h2 class="product-card__title">Reusable Cup</h2>
+      <div class="product-card__art"><svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 120h260v340a20 20 0 0 1-20 20H90a20 20 0 0 1-20-20V120z" fill="#151515"/>
+        <path d="M70 120l24-40h212l24 40H70z" fill="#151515" opacity=".55"/>
+        <rect x="104" y="180" width="192" height="230" rx="10" fill="#fff" opacity=".95"/>
+        <text x="200" y="278" text-anchor="middle" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="80" font-weight="800" fill="#87ceeb">CUP</text>
+        <rect x="140" y="310" width="120" height="10" rx="5" fill="#87ceeb" opacity=".6"/>
+        <circle cx="200" cy="376" r="22" fill="#87ceeb" opacity=".85"/>
+      </svg></div>
+      <span class="product-card__price">$34.95</span>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== Footer ===================== -->
+<footer class="footer">
+  <div class="footer__stripes" aria-hidden="true"></div>
+
+  <div class="footer__top">
+    <div class="footer__col footer__col--info">
+      <span class="footer__col-label">Our Cafe</span>
+      <div class="footer__shop-info">
+        Unit 12/12 Roasters Lane,<br>
+        Fitzroy North VIC 3068<br>
+        Ph. (03) 7013 1212
+        <br><br>
+        Monday to Friday: 6 am &ndash; 3 pm<br>
+        Saturday: 7:30 am &ndash; 1 pm<br>
+        Sunday: Closed
+      </div>
+    </div>
+
+    <div class="footer__col footer__col--menu">
+      <span class="footer__col-label">Menu</span>
+      <ul class="footer__menu-list" role="list">
+        <li><a href="contact.html" class="footer__menu-link">Track Your Order</a></li>
+        <li><a href="contact.html" class="footer__menu-link">Manage Your Subscription</a></li>
+        <li><a href="contact.html" class="footer__menu-link">Help &amp; FAQs</a></li>
+        <li><a href="contact.html" class="footer__menu-link">Privacy Policy</a></li>
+        <li><a href="contact.html" class="footer__menu-link">Returns</a></li>
+        <li><a href="contact.html" class="footer__menu-link">Terms of Service</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col footer__col--newsletter">
+      <h2 class="footer__newsletter-heading">Stay in the loop for fresh brews, tasty treats, and exclusive perks.</h2>
+      <form class="footer__newsletter-form">
+        <span class="footer__form-label">Your Email</span>
+        <div class="footer__form-field">
+          <input type="email" class="footer__form-input" placeholder="name@gmail.com" required aria-label="Email">
+          <button type="submit" class="footer__subscribe-btn">Subscribe</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="footer__col footer__col--social">
+      <span class="footer__col-label">Social</span>
+      <div class="footer__social-list">
+        <a href="#" class="footer__social-icon" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a href="#" class="footer__social-icon" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="footer__social-icon" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.5A2.5 2.5 0 0 0 2.4 7.3C2 8.8 2 12 2 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.8 1.8C5.7 19 12 19 12 19s6.3 0 7.8-.5a2.5 2.5 0 0 0 1.8-1.8C22 15.2 22 12 22 12zM10 15V9l5 3-5 3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__logo-area">
+    <div class="footer__logo-lottie">
+      <svg class="footer-mark" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#ffffff">
+          <g class="footer-mark__glyph"><rect x="60" y="60" width="52" height="190" rx="26"/></g>
+          <g class="footer-mark__glyph"><rect x="132" y="60" width="52" height="190" rx="26"/></g>
+          <g class="footer-mark__glyph footer__dots">
+            <circle cx="248" cy="120" r="26"/><circle cx="248" cy="200" r="26"/>
+          </g>
+          <g class="footer-mark__glyph"><rect x="320" y="60" width="52" height="190" rx="26"/></g>
+          <g class="footer-mark__glyph"><rect x="392" y="60" width="52" height="190" rx="26"/></g>
+        </g>
+        <g fill="#ffffff" opacity=".18">
+          <text x="500" y="215" font-family="Inter Tight, Helvetica, Arial, sans-serif" font-size="150" font-weight="800" letter-spacing="6">COFFEE ROASTERS</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <small class="footer__copyright">&copy; 2026, 12:12</small>
+    <small class="footer__credit">Roasted &amp; built in-house</small>
+  </div>
+</footer>
+
+<!-- ===================== Cart drawer ===================== -->
+<div class="cart-overlay" data-cart-overlay></div>
+<aside class="cart-drawer" data-cart-drawer aria-label="Cart">
+  <div class="cart-drawer__head">
+    <span class="cart-drawer__title">Your cart</span>
+    <button class="header__icon" data-cart-close aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="cart-drawer__items" data-cart-items></div>
+  <div class="cart-drawer__foot">
+    <div class="cart-drawer__total"><span>Subtotal</span><span data-cart-total>$0.00 AUD</span></div>
+    <button class="cart-drawer__checkout">Checkout</button>
+  </div>
+</aside>
+
+<!-- ===================== Newsletter popup ===================== -->
+<button class="discount-chip" data-discount-chip>Get 15% off</button>
+
+<div class="popup" data-popup>
+  <div class="popup__box">
+    <button class="popup__close" data-popup-close aria-label="Close">&times;</button>
+    <div class="popup__art">
+      <svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="380" fill="#b9e3f4"/>
+        <path d="M0 250h300v130H0z" fill="#f9ce03"/>
+        <path d="M60 60l60-40 60 40-30 90H90L60 60z" fill="#e37428" opacity=".9"/>
+        <rect x="96" y="150" width="108" height="110" rx="12" fill="#f38ea1"/>
+        <rect x="200" y="180" width="52" height="80" rx="10" fill="#00a86b"/>
+        <circle cx="70" cy="200" r="34" fill="#4352b7"/>
+        <g fill="#151515">
+          <rect x="88" y="286" width="14" height="54" rx="7"/>
+          <rect x="108" y="286" width="14" height="54" rx="7"/>
+          <circle cx="140" cy="300" r="7"/><circle cx="140" cy="326" r="7"/>
+          <rect x="158" y="286" width="14" height="54" rx="7"/>
+          <rect x="178" y="286" width="14" height="54" rx="7"/>
+        </g>
+      </svg>
+    </div>
+    <div class="popup__body">
+      <svg width="70" height="30" viewBox="0 0 70 30" fill="none">
+        <circle cx="14" cy="15" r="13" fill="#e37428"/>
+        <path d="M32 28a13 13 0 0 1 26 0z" fill="#f9ce03"/>
+        <circle cx="60" cy="15" r="9" fill="#00a86b"/>
+      </svg>
+      <h2 class="popup__title">15% OFF</h2>
+      <p class="popup__text">Sign up to get 15% off your first coffee order and exclusive access to subscriber-only deals!</p>
+      <button class="popup__cta" data-popup-close>Order now</button>
+      <p class="popup__note">Discount applied at checkout without a code</p>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
